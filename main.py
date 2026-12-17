@@ -6,7 +6,7 @@ import os
 notion = Client(auth=os.environ["NOTION_TOKEN"])
 
 # 데이터베이스 ID
-DATABASE_ID = "439abac8193a806d8474000cab81eb77"
+DATABASE_ID = "439abac8193a8032a203d5eef0db8758"
 
 # 테스트 데이터 입력
 notion.pages.create(
